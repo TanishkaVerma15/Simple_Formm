@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>formm</title>
+</head>
+
+<body>
+
+<center>
+    <h1><i>College Application Form</i></h1>
+</center>
+
+<hr>
+
+<form>
+
+<fieldset>
+<legend><strong>Personal Details</strong></legend>
+
+<label>First Name:</label>
+<input type="text" name="fname"><br><br>
+
+<label>Middle Name:</label>
+<input type="text" name="mname"><br><br>
+
+<label>Last Name:</label>
+<input type="text" name="lname"><br><br>
+
+<label>Date of Birth:</label>
+<input type="date" name="dob"><br><br>
+
+<label>Gender:</label><br>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+<br><br>
+
+<label>Email:</label>
+<input type="email" name="email"><br><br>
+
+<label>Phone Number:</label>
+<input type="number" name="phone"><br><br>
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend><strong>Address Details</strong></legend>
+
+<label>Address:</label>
+<textarea name="address" rows="3" cols="30"></textarea><br><br>
+
+<label>City:</label>
+<select name="city">
+    <option>Lucknow</option>
+    <option>Sitapur</option>
+    <option>Bangalore</option>
+    <option>Mumbai</option>
+</select>
+
+<label>State:</label>
+<select name="state">
+    <option>Uttar Pradesh</option>
+    <option>Bihar</option>
+    <option>Andhra Pradesh</option>
+    <option>Arunachal Pradesh</option>
+</select>
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend><strong>Course & Hobbies</strong></legend>
+
+<label>Course:</label><br>
+<input type="radio" name="course" value="BCA"> BCA
+<input type="radio" name="course" value="MCA"> MCA
+<input type="radio" name="course" value="BTECH"> BTECH
+<input type="radio" name="course" value="BBA"> BBA
+<br><br>
+
+<label>Hobbies:</label><br>
+<input type="checkbox" name="hobby" value="Badminton"> Badminton
+<input type="checkbox" name="hobby" value="Music"> Music
+<input type="checkbox" name="hobby" value="Riding"> Riding
+<input type="checkbox" name="hobby" value="Dancing"> Dancing
+<br><br>
+
+</fieldset>
+
+<br>
+
+<center>
+<button type="submit"> SUBMIT </button>
+<button type="reset"> RESET </button>
+</center>
+
+</form>
+
+</body>
+</html>
